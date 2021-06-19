@@ -1,4 +1,4 @@
-### June 7 - June 19
+### Weeks 1-2 (June 7 - June 21)
 
 - Started working on the front-end / initialized React project
 - Converted provided sample data-set from CSV format to JSON
