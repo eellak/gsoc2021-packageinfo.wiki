@@ -9,6 +9,6 @@
 
 Added functionality in front-end:
 - URL query parameters, so that searching results can reproduced via links
-- Export selected (or all) packages to CSV, JSON format 
-- Select the data table's columns to be presented 
+- Export selected (or all) packages to CSV, JSON format options
+- Select the data table's columns to be presented options
 - React performance improvements by programmatically preventing unnecessary re-renders
