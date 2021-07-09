@@ -4,3 +4,11 @@
 - Converted provided sample data-set from CSV format to JSON
 - Studied [react-data-table component documentation](https://github.com/jbetancur/react-data-table-component#readme)
 - Implemented first working front-end version and created corresponding [*Pull Request*](https://github.com/eellak/gsoc2021-packageinfo/pull/2#issue-673898190)
+
+### Weeks 3-4 (June 22 - July 5)
+
+Added functionality in front-end:
+- URL query parameters, so that searching results can reproduced via links
+- Export selected (or all) packages to CSV, JSON format 
+- Select the data table's columns to be presented 
+- React performance improvements by programmatically preventing unnecessary re-renders
