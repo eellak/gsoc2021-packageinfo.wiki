@@ -13,7 +13,7 @@ Added functionality in front-end:
 - Select the data table's columns to be presented options
 - React performance improvements by programmatically preventing unnecessary re-renders
 
-### Weeks 5 (July 6 - July 12)
+### Week 5 (July 6 - July 12)
 - Implemented a python script for collecting Ubuntu packages' info
 - Exported all Ubuntu packages' info to JSON file
 - Added Dockerfile for Ubuntu packages
