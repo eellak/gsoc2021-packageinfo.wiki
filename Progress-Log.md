@@ -17,3 +17,8 @@ Added functionality in front-end:
 - Implemented a python script for collecting Ubuntu packages' info
 - Exported all Ubuntu packages' info to JSON file
 - Added Dockerfile for Ubuntu packages
+
+### Week 6 (July 13 - July 19)
+- Made improvements to the package collector script (added parallel processing for faster execution)
+- Exported all Ubuntu packages' info to new JSON file (SWHIDs now included)
+- Added extra Dockerfiles for Debian, Fedora distributions
