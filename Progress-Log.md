@@ -14,7 +14,7 @@ Added functionality in front-end:
 - React performance improvements by programmatically preventing unnecessary re-renders
 
 ### Week 5 (July 6 - July 12)
-- Implemented a python script for collecting Ubuntu packages' info
+- Implemented a python script for collecting apt packages' info
 - Exported all Ubuntu packages' info to JSON file
 - Added Dockerfile for Ubuntu packages
 
