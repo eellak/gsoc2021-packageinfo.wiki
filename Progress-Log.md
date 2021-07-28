@@ -22,3 +22,8 @@ Added functionality in front-end:
 - Made improvements to the package collector script (added parallel processing for faster execution)
 - Exported all Ubuntu packages' info to new JSON file (SWHIDs now included)
 - Added extra Dockerfiles for Debian, Fedora distributions
+
+### Week 7 (July 20 - July 26)
+- Starting implementing the backend (Django)
+- Implementing the db's schema via Django models
+- Implementing API endpoints for db querying
