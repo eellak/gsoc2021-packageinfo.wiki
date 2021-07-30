@@ -24,6 +24,6 @@ Added functionality in front-end:
 - Added extra Dockerfiles for Debian, Fedora distributions
 
 ### Week 7 (July 20 - July 26)
-- Starting implementing the backend (Django)
+- Implementing the backend (Django)
 - Implementing the db's schema via Django models
 - Implementing API endpoints for db querying
